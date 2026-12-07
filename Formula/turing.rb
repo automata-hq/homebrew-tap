@@ -1,8 +1,8 @@
 class Turing < Formula
   desc "Native Rust + Metal 3 local LLM inference engine for Apple Silicon"
   homepage "https://github.com/automata-hq/homebrew-tap"
-  url "https://github.com/automata-hq/homebrew-tap/releases/download/turing-v0.1.0/turing-v0.1.0-aarch64-apple-darwin.tar.gz"
-  sha256 "8633683f3991c17dddd797db667f555c8d28324aa0c489047a2d54c6dab29032"
+  url "https://github.com/automata-hq/homebrew-tap/releases/download/turing-v0.1.1/turing-v0.1.1-aarch64-apple-darwin.tar.gz"
+  sha256 "8a6344aec197343d72660f1a44f29fce7c51b9602bd033f6c026ab91b52c23cd"
   license "Apache-2.0"
 
   depends_on arch: :arm64
